@@ -1,4 +1,4 @@
-// Your bot's behaviour. Add commands here; grammY's docs (grammy.dev) cover
+/ Your bot's behaviour. Add commands here; grammY's docs (grammy.dev) cover
 // keyboards, sessions, files, inline queries and everything else.
 
 import { InlineKeyboard } from "grammy"
@@ -22,3 +22,4 @@ export function registerCommands(bot) {
 
   bot.on("message:text", (ctx) => ctx.reply(ctx.message.text))
 }
+
